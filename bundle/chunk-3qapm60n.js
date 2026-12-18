@@ -1,0 +1,3 @@
+// @bun @bytecode
+import o from"path";import{stat as a}from"fs/promises";function pV(e,t){return[...new Set([e,...s(t).map((n)=>o.join(n,".opencode"))])]}function Tge(e,t){let n=s(t);return n.slice(n.indexOf(o.resolve(e))).map((r)=>o.join(r,".opencode"))}async function kge(e){let t=s(e),n=await Promise.all(t.map((r)=>Promise.all([".git",".hg"].map((i)=>a(o.join(r,i)).then(()=>!0,(c)=>HS(c)?!1:Promise.reject(c)))).then((i)=>i.some(Boolean))));return t.findLast((r,i)=>n[i])??o.resolve(e)}function HS(e){if(!e||typeof e!=="object")return!1;let t="code"in e?e.code:void 0;return t==="ENOENT"||t==="ENOTDIR"}function s(e){let t=[];for(let n=o.resolve(e);;n=o.dirname(n))if(t.push(n),o.dirname(n)===n)break;return t.reverse()}
+export{pV,Tge,kge,HS};

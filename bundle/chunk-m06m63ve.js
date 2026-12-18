@@ -1,0 +1,3 @@
+// @bun @bytecode
+import{_}from"//mnt/d/FocusCode-native/chunk-1j3c8qnp.js";import{t,k,o,I}from"//mnt/d/FocusCode-native/chunk-r09kfr77.js";var e=o({label:t.annotate({description:"Display text (1-5 words, concise)"}),description:t.annotate({description:"Explanation of choice"})}),n={question:t.annotate({description:"Complete question"}),header:t.annotate({description:"Very short label (max 30 chars)"}),options:I(e).annotate({description:"Available choices"}),multiple:k.pipe(_).annotate({description:"Allow selecting multiple choices"})},jve=o(n).annotate({identifier:"Question.Prompt"}),Fve=I(t).annotate({identifier:"Question.Answer"});
+export{jve,Fve};

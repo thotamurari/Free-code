@@ -1,0 +1,3 @@
+// @bun @bytecode
+import{St}from"//mnt/d/FocusCode-native/chunk-xgnzy7df.js";import{oO,ar,Ga}from"//mnt/d/FocusCode-native/chunk-d0en3mv0.js";import{U,ee,E,H,X,je}from"//mnt/d/FocusCode-native/chunk-tqj35gmp.js";function ut(e){return e}var vme=oO({type:"sdk.plugin.updated",schema:{}});class Dk extends U()("@opencode/SdkPlugins"){}var i=ee(Dk,H(function*(){let e=yield*ar,o=new Map,n=0;return Dk.of({register:(r)=>E(()=>{o.set(r.id,{...r,revision:String(++n),source:{type:"sdk"}})}).pipe(X(e.publish(vme,{},{global:!0})),je),all:()=>[...o.values()]})})),FX=St({service:Dk,layer:i,deps:[Ga]});
+export{ut,vme,Dk,FX};

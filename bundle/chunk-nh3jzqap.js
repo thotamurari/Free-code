@@ -1,0 +1,3 @@
+// @bun @bytecode
+import{Ge}from"//mnt/d/FocusCode-native/chunk-10ftz2ga.js";import{HDe}from"//mnt/d/FocusCode-native/chunk-4jd1wk83.js";import{eo}from"//mnt/d/FocusCode-native/chunk-vhjpvb5m.js";import{ad}from"//mnt/d/FocusCode-native/chunk-gawf5z99.js";var O0e=Ge.make("openai-compatible"),JMe=[HDe],jG=(e)=>{let o=e.provider??"openai-compatible",{provider:r,baseURL:t,apiKey:i,auth:d,...p}=e,n=HDe.with({...p,provider:o,endpoint:{baseURL:t},auth:ad(e,[])});return{id:Ge.make(o),model:(s)=>n.model({id:s}),configure:jG}},QMe={id:O0e,configure:jG},ZMe=(e,{provider:o,...r})=>jG({...eo(r),provider:o}).model(e);
+export{O0e,JMe,jG,QMe,ZMe};

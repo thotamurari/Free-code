@@ -1,0 +1,2 @@
+// @bun @bytecode
+import{ca}from"//mnt/d/FocusCode-native/chunk-7gn41ex4.js";import{n,D}from"//mnt/d/FocusCode-native/chunk-vp9xjp3k.js";var o=n(function(i){Object.defineProperty(i,"__esModule",{value:!0});i.getMachineId=void 0;var t=D("fs"),r=ca();async function d(){let a=["/etc/machine-id","/var/lib/dbus/machine-id"];for(let s of a)try{return(await t.promises.readFile(s,{encoding:"utf8"})).trim()}catch(e){r.diag.debug(`error reading machine id: ${e}`)}return}i.getMachineId=d});export default o();

@@ -1,0 +1,3 @@
+// @bun @bytecode
+import{st,_}from"//mnt/d/FocusCode-native/chunk-1j3c8qnp.js";import{t,o,I,Q}from"//mnt/d/FocusCode-native/chunk-r09kfr77.js";var e=o({current:_(t),default:_(t)}).annotate({identifier:"Vcs.Branch"}),nJ=o({provider:_(t),branch:e}).annotate({identifier:"Vcs.Info"}),fJ=I(t).annotate({identifier:"Vcs.BranchList"}),pJ=o({name:t,ref:t,source:Q(["reflog","default"])}).annotate({identifier:"Vcs.Base"}),qne=Q(["working","branch","committed"]).annotate({identifier:"Vcs.Mode"}),Cwe=Q(["files","folders"]).annotate({identifier:"Vcs.Untracked"}),uJ=o({file:t,additions:st,deletions:st,status:Q(["added","deleted","modified"])}).annotate({identifier:"Vcs.FileStatus"});
+export{nJ,fJ,pJ,qne,Cwe,uJ};

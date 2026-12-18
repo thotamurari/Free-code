@@ -1,0 +1,3 @@
+// @bun @bytecode
+import{ca}from"//mnt/d/FocusCode-native/chunk-7gn41ex4.js";import{$3}from"//mnt/d/FocusCode-native/chunk-fz8bsaq3.js";import{n}from"//mnt/d/FocusCode-native/chunk-vp9xjp3k.js";var a=n(function(s){Object.defineProperty(s,"__esModule",{value:!0});s.getMachineId=void 0;var i=$3(),c=ca();async function o(){try{let t=(await i.execAsync('ioreg -rd1 -c "IOPlatformExpertDevice"')).stdout.split(`
+`).find((u)=>u.includes("IOPlatformUUID"));if(!t)return;let r=t.split('" = "');if(r.length===2)return r[1].slice(0,-1)}catch(e){c.diag.debug(`error reading machine id: ${e}`)}return}s.getMachineId=o});export default a();

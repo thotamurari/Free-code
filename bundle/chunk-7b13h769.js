@@ -1,0 +1,3 @@
+// @bun @bytecode
+import{_}from"//mnt/d/FocusCode-native/chunk-1j3c8qnp.js";import{zse}from"//mnt/d/FocusCode-native/chunk-gq52nfgt.js";import{eZ,t,w,o,Q,Eo}from"//mnt/d/FocusCode-native/chunk-r09kfr77.js";import{B}from"//mnt/d/FocusCode-native/chunk-vp9xjp3k.js";var TN={};B(TN,{Definition:()=>CEe,Goal:()=>TN,State:()=>Sz,Status:()=>e});var e=Q(["active","paused","complete"]),Sz=o({id:t,objective:t,status:e,reason:_(t),rounds:w,maxRounds:w,stalls:_(w),boot:t,updatedAt:w}).annotate({identifier:"Goal.State"}),CEe=zse({id:"opencode.goal",methods:{get:{input:eZ(o({sessionID:t})),output:eZ(Eo(Sz))}},events:{changed:{schema:eZ(o({sessionID:t,goal:Eo(Sz)}))}}});
+export{Sz,CEe,TN};

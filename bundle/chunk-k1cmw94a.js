@@ -1,0 +1,2 @@
+// @bun @bytecode
+import{i$,z2}from"//mnt/d/FocusCode-native/chunk-zr3a6g4m.js";import{l}from"//mnt/d/FocusCode-native/chunk-tqj35gmp.js";import{B}from"//mnt/d/FocusCode-native/chunk-vp9xjp3k.js";var ebe={};B(ebe,{makeClient:()=>c});var c=l(function*(t,o){let e,a=yield*z2(t,{disableFatalDefects:o?.disableFatalDefects,onFromServer(r){return e.write(r)}});return e=yield*i$(t,{supportsAck:!0,flatten:o?.flatten,onFromClient({message:r}){return a.write(0,r)}}),e.client});export{ebe};

@@ -1,0 +1,3 @@
+// @bun @bytecode
+import{Rr,Ve,i,fs,t,Ro,Se,Ie,vf,_s,he,H0}from"//mnt/d/FocusCode-native/chunk-r09kfr77.js";import{_H,Un,na,dt,jc}from"//mnt/d/FocusCode-native/chunk-61vqhcnt.js";import{ep}from"//mnt/d/FocusCode-native/chunk-tqj35gmp.js";var si=he.check(vf(0)),st=he.check(_s(0)),qi=t.pipe(Ro("RelativePath"),Rr({identifier:"RelativePath"})),Ue=t.pipe(Ro("AbsolutePath"),Rr({identifier:"AbsolutePath"})),_=(e)=>Ve(e).pipe(Se(i(fs(e)),{decode:na({strict:!1}),encode:jc(ep((o)=>o!==void 0))})),ex=(e,o)=>Object.defineProperties(e,Object.getOwnPropertyDescriptors(o)),jr=(e)=>(o)=>ex(o,e(o)),vH=Ie.pipe(Se(H0,{decode:dt((e)=>_H(e)),encode:dt((e)=>Un(e))}));
+export{si,st,qi,Ue,_,ex,jr,vH};

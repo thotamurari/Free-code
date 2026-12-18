@@ -1,0 +1,3 @@
+// @bun @bytecode
+var Hh;((o)=>{let n=["brave","calm","clever","cosmic","crisp","curious","eager","gentle","glowing","happy","hidden","jolly","kind","lucky","mighty","misty","neon","nimble","playful","proud","quick","quiet","shiny","silent","stellar","sunny","swift","tidy","witty"],e=["cabin","cactus","canyon","circuit","comet","eagle","engine","falcon","forest","garden","harbor","island","knight","lagoon","meadow","moon","mountain","nebula","orchid","otter","panda","pixel","planet","river","rocket","sailor","squid","star","tiger","wizard","wolf"];function t(){return[n[Math.floor(Math.random()*n.length)],e[Math.floor(Math.random()*e.length)]].join("-")}o.create=t})(Hh||={});
+export{Hh};

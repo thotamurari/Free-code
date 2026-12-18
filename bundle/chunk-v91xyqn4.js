@@ -1,0 +1,3 @@
+// @bun @bytecode
+import{PI}from"//mnt/d/FocusCode-native/chunk-10ftz2ga.js";var r=(e)=>Object.entries(e).filter((n)=>n[1]!==void 0),t=(e)=>{let n=Object.fromEntries(r({store:e?.store,reasoningEffort:e?.reasoningEffort,reasoningSummary:e?.reasoningSummary,include:e?.include,textVerbosity:e?.textVerbosity,serviceTier:e?.serviceTier}));if(Object.keys(n).length===0)return;return n},o=(e)=>{let n=e.toLowerCase();if(!n.includes("gpt-5")||n.includes("gpt-5-chat")||n.includes("gpt-5-pro"))return;return t({reasoningEffort:"medium",reasoningSummary:"auto",include:["reasoning.encrypted_content"]})},i=(e)=>PI(t({store:!1}),o(e)),d1=(e,n)=>({...n,providerOptions:PI(i(e),n.providerOptions)});
+export{d1};

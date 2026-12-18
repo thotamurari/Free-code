@@ -1,0 +1,3 @@
+// @bun @bytecode
+import{ae,va,I,mu}from"//mnt/d/FocusCode-native/chunk-r09kfr77.js";import{ni,ei,g0,p,qs,L,m,bc,je}from"//mnt/d/FocusCode-native/chunk-tqj35gmp.js";import{B}from"//mnt/d/FocusCode-native/chunk-vp9xjp3k.js";var ipe={};B(ipe,{findAll:()=>o,findNonEmpty:()=>a,findOne:()=>Kq,findOneOption:()=>r,void:()=>KS});var o=(e)=>{let t=va(e.Request),c=ae(mu(I(e.Result)));return(f)=>m(m(t(f),e.execute),c)},a=(e)=>{let t=o(e);return(c)=>m(t(c),(f)=>ni(f)?p(f):L(new g0))},KS=(e)=>{let t=va(e.Request);return(c)=>je(m(t(c),e.execute))};var Kq=(e)=>{let t=va(e.Request),c=ae(e.Result);return(f)=>m(m(t(f),e.execute),(n)=>ei(n)?c(n[0]):L(new g0))},r=(e)=>{let t=va(e.Request),c=ae(e.Result);return(f)=>m(m(t(f),e.execute),(n)=>ei(n)?bc(c(n[0])):qs)};
+export{KS,Kq,ipe};
