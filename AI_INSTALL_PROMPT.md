@@ -44,6 +44,10 @@ Follow these steps carefully:
    d. Open a new terminal or reload PATH, then verify:
       focuscode --version
       focuscode debug paths
+   e. Alternative for Windows users who prefer a direct download: the complete
+      FocusCode_CLI.zip is available on Google Drive at
+      https://drive.google.com/file/d/1G22MVX7XQcwj2LHkNZ_XkHWLCOeh76JZ/view?usp=sharing
+      Download and extract it, then run build\focuscode.exe.
 
 4. If focuscode --version does not report v2.2.5, inspect the installer
    output and fix the error before finishing.
@@ -81,8 +85,9 @@ https://github.com/thotamurari/Free-code:
 ```text
 Install FocusCode for Windows from https://github.com/thotamurari/Free-code:
 
-- Clone the repo to %USERPROFILE%\Free-code if needed.
-- Run:
+- Direct download (complete ZIP):
+  https://drive.google.com/file/d/1G22MVX7XQcwj2LHkNZ_XkHWLCOeh76JZ/view?usp=sharing
+- Or clone the repo to %USERPROFILE%\Free-code and run:
   powershell -ExecutionPolicy Bypass -File "$HOME\Free-code\windows\install-windows.ps1"
 - Open a new terminal / reload PATH and verify `focuscode --version` shows focuscode v2.2.5.
 - Report the installed location and any errors. Keep my existing OpenCode config untouched.

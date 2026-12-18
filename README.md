@@ -17,14 +17,17 @@ It can share `~/.config/opencode` with vanilla `opencode` for model/provider con
 
 ## Windows version
 
-A Windows build is included in the [`windows/`](windows/README.md) folder:
+**Windows users — download the complete ZIP (Google Drive):**  
+[Download FocusCode_CLI.zip](https://drive.google.com/file/d/1G22MVX7XQcwj2LHkNZ_XkHWLCOeh76JZ/view?usp=sharing)
+
+A Windows build is also included in the [`windows/`](windows/README.md) folder:
 
 - `focuscode.exe` (split ZIP parts)
 - `wslsh.exe`, `focuscode.cmd`, `focuscode-wsl.sh`
 - `install-windows.ps1` one-command Windows installer
 - Full Windows guide: [`windows/README.md`](windows/README.md)
 
-Quick Windows install:
+Quick Windows install (from the repository):
 
 ```powershell
 git clone https://github.com/thotamurari/Free-code.git
@@ -42,7 +45,9 @@ You can let an AI coding agent install FocusCode for you. Copy the full prompt f
 Please install FocusCode from https://github.com/thotamurari/Free-code.
 Detect whether I am on Linux/WSL or Windows, then use the matching installer:
 - Linux/WSL: clone the repo, run ./install.sh, ensure ~/.local/bin is on PATH, verify `focuscode --version` shows focuscode v2.2.5.
-- Windows: clone the repo, run windows\install-windows.ps1 with PowerShell ExecutionPolicy Bypass, open a new terminal, verify `focuscode --version`.
+- Windows: download the complete ZIP from Google Drive if preferred:
+  https://drive.google.com/file/d/1G22MVX7XQcwj2LHkNZ_XkHWLCOeh76JZ/view?usp=sharing
+  or clone the repo, run windows\install-windows.ps1 with PowerShell ExecutionPolicy Bypass, open a new terminal, verify `focuscode --version`.
 Keep my existing ~/.config/opencode and any vanilla opencode installation untouched, and report the installed path, version, and any errors.
 ```
 

@@ -21,7 +21,19 @@ The installer verifies this hash after extraction.
 
 ---
 
-## Install on Windows — step by step
+## Direct download — complete Windows ZIP (easiest)
+
+Windows users can download the complete `FocusCode_CLI.zip` from Google Drive:
+
+**Download:** [FocusCode_CLI.zip](https://drive.google.com/file/d/1G22MVX7XQcwj2LHkNZ_XkHWLCOeh76JZ/view?usp=sharing)
+
+1. Open the link and download `FocusCode_CLI.zip`.
+2. Extract it (it contains a `build` folder with `focuscode.exe`, `focuscode.brand`, and `focuscode.version`).
+3. Run `build\focuscode.exe` directly, or copy `wslsh.exe` and `focuscode.cmd` from this `windows` folder into the extracted `build` folder and run `focuscode.cmd` to enable the WSL shell helper.
+
+---
+
+## Install from the repository — step by step
 
 ### 1. Requirements
 
@@ -30,7 +42,15 @@ The installer verifies this hash after extraction.
 - Git (optional, needed for the `git clone` method below)
 - WSL is optional, but recommended if you want FocusCode's shell tool to run Linux commands through `wslsh.exe`
 
-### 2. Get the repository
+### 2. Get FocusCode
+
+**Option A — direct download (easiest):** Download the complete ZIP from Google Drive:
+
+[FocusCode_CLI.zip](https://drive.google.com/file/d/1G22MVX7XQcwj2LHkNZ_XkHWLCOeh76JZ/view?usp=sharing)
+
+Extract it, then run `build\focuscode.exe` (or copy `wslsh.exe` and `focuscode.cmd` from this `windows` folder next to `focuscode.exe` and run `focuscode.cmd`). You can skip step 3 if you use the Drive ZIP.
+
+**Option B — clone the repository and run the installer:**
 
 Using Git:
 
@@ -41,7 +61,7 @@ cd Free-code\windows
 
 Or download the repository ZIP from GitHub and extract it, then open PowerShell in the `windows` folder.
 
-### 3. Run the Windows installer
+### 3. Run the Windows installer (Option B)
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\install-windows.ps1
@@ -57,8 +77,16 @@ The installer:
 
 ### 4. Open a new terminal and verify
 
+If you used Option B (installer), open a **new** terminal and run:
+
 ```powershell
 focuscode --version
+```
+
+If you used Option A (Drive ZIP), run from the extracted folder:
+
+```powershell
+.\build\focuscode.exe --version
 ```
 
 Expected:
@@ -69,8 +97,16 @@ focuscode v2.2.5
 
 ### 5. Start FocusCode
 
+Option B (installer):
+
 ```powershell
 focuscode
+```
+
+Option A (Drive ZIP):
+
+```powershell
+.\build\focuscode.exe
 ```
 
 Or run a one-shot prompt:
@@ -78,6 +114,8 @@ Or run a one-shot prompt:
 ```powershell
 focuscode run --auto "Reply with exactly one word: ok"
 ```
+
+(For Option A, replace `focuscode` with `.\build\focuscode.exe`.)
 
 ---
 
